@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Noel 2026 – Cháu chúc chú</title>
+<meta name="claude:search" content="Thiệp Giáng sinh 2026 tương tác: trái tim và cây thông ghép từ chữ Merry Christmas đập theo nhịp, bầu trời sao kỷ niệm bấm vào xem lời nhắn, hộp nhạc xoay có lời chạy theo nhạc và thư tay, vé tàu Bắc Cực 3D bấm lỗ có pháo hoa, ứng dụng thời tiết trái tim với tuyết rơi.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1a0b10">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Thiệp Giáng sinh 2026 tương tác: trái tim, cây thông, lò sưởi, bầu trời sao, hộp nhạc piano, vé tàu Bắc Cực và thời tiết trái tim.">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a1024;--ink:#f4efe4;--mute:#a3b2d8;--gold:#f3c871;--red:#e5575a;--pine:#58c796;--glass:rgba(255,255,255,.07);--line:rgba(255,255,255,.18);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;min-height:100vh;background:radial-gradient(120% 80% at 50% 0,#1d2354,#0a1024 60%,#060a18);color:var(--ink);font:16px/1.65 "Be Vietnam Pro",system-ui,sans-serif}
+#sn{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+main{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:28px 16px 60px}
+h1{font:700 clamp(40px,9vw,68px)/1.05 "Dancing Script",cursive;margin:0;color:var(--gold);text-align:center}
+.sub{text-align:center;color:var(--mute);margin:6px 0 18px}
+.names{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:16px}
+.names label{font-size:13px;color:var(--mute)}
+input[type=text]{width:100%;padding:9px 10px;border-radius:10px;border:1px solid var(--line);background:var(--glass);color:var(--ink);font:inherit}
+nav{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px;margin-bottom:14px}
+nav button,.btn{flex:none;border:1px solid var(--line);background:var(--glass);color:var(--ink);padding:9px 16px;border-radius:99px;font:600 14px "Be Vietnam Pro",sans-serif;cursor:pointer}
+nav button[aria-selected=true],.btn.on{background:var(--gold);color:#2a1a05;border-color:var(--gold)}
+button:focus-visible,input:focus-visible,[contenteditable]:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.pane[hidden]{display:none}
+.hand{font-family:"Dancing Script",cursive;font-weight:700}
+.panel{border:1px solid var(--line);background:var(--glass);border-radius:22px;padding:18px;backdrop-filter:blur(6px)}
+canvas.big{width:100%;height:min(86vw,460px);display:block}
+.wish{font-size:18px;line-height:1.75;margin:14px 4px 0}
+.wish b{color:var(--gold)}
+.row{display:flex;gap:8px;justify-content:center;margin-bottom:6px}
+/* sky */
+#sky{position:relative;height:min(110vw,520px);border-radius:22px;overflow:hidden;border:1px solid var(--line);background:linear-gradient(#05081a,#16205a)}
+#sky canvas{position:absolute;inset:0;width:100%;height:100%}
+.ms{position:absolute;transform:translate(-50%,-50%);background:none;border:0;color:var(--gold);font-size:44px;line-height:1;cursor:pointer;text-shadow:0 0 14px var(--gold),0 0 32px #f3c87188;animation:tw 2.4s ease-in-out infinite;min-width:48px;min-height:48px}
+@keyframes tw{50%{transform:translate(-50%,-50%) scale(1.25) rotate(18deg);opacity:.75}}
+#mc{position:absolute;inset:auto 12px 12px 12px;background:rgba(10,16,36,.94);border:1px solid var(--gold);border-radius:18px;padding:14px;max-height:75%;overflow:auto}
+#mc[hidden]{display:none}
+#mc h3{margin:0;font:700 26px "Dancing Script",cursive;color:var(--gold)}
+#mc img{max-width:100%;max-height:150px;border-radius:12px;display:block;margin:8px 0}
+.sm{font-size:13px;color:var(--mute)}
+/* music */
+.box{display:grid;grid-template-columns:150px 1fr;gap:16px;align-items:center}
+#disc{width:150px;height:150px;border-radius:50%;background:repeating-radial-gradient(#111 0 2px,#1c1c28 3px 5px),#111;box-shadow:0 0 0 6px #2a2f55,0 10px 30px #0008;position:relative;display:grid;place-items:center}
+#disc::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0,transparent,#ffffff30 10%,transparent 25%,transparent 50%,#ffffff30 60%,transparent 75%)}
+#disc i{width:52px;height:52px;border-radius:50%;background:radial-gradient(var(--gold),#c9902f);display:grid;place-items:center;font-style:normal;font-size:22px;color:#4a2a05}
+#disc.spin{animation:sp 4s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+#ly{height:150px;overflow:auto;scroll-behavior:smooth;padding:4px 0}
+#ly p{margin:0 0 8px;font-size:17px;opacity:.38;transition:opacity .4s}
+#ly p.on{opacity:1}
+#ly span{transition:color .3s}
+#ly span.s{color:var(--gold)}
+#letter{max-height:0;overflow:hidden;transition:max-height 1s ease}
+#letter.open{max-height:900px}
+.paper{margin-top:16px;background:#f7ecd2;color:#3b2a14;border-radius:6px;padding:20px 22px;font:600 22px/1.6 "Dancing Script",cursive;transform:rotate(-.8deg);box-shadow:0 12px 30px #0006}
+/* ticket */
+.stage{position:relative;perspective:900px;padding:10px 0}
+#cv3{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:3}
+.ticket{--rx:0deg;--ry:0deg;--gx:50%;--gy:50%;position:relative;display:grid;grid-template-columns:1fr 112px;color:#2a1a0a;border-radius:16px;background:linear-gradient(135deg,#f8e7b6,#e6b862 55%,#f6dd9c);box-shadow:0 22px 40px #0008;transform:rotateX(var(--rx)) rotateY(var(--ry));transition:transform .12s;transform-style:preserve-3d;overflow:hidden}
+.ticket::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--gx) var(--gy),#fff9,transparent 45%);mix-blend-mode:soft-light;pointer-events:none}
+.tm{padding:18px 18px 18px 22px;border-right:3px dashed #7a521e}
+.tm h2{margin:0;font:700 30px "Dancing Script",cursive;color:#8a1f26}
+.tm small{display:block;font-size:12px;color:#6b4a1d}
+.tm dl{margin:10px 0 0;display:grid;grid-template-columns:auto 1fr;gap:2px 12px;font-size:14px}
+.tm dt{color:#6b4a1d}.tm dd{margin:0;font-weight:700}
+.ts{padding:14px 8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;font-size:12px;text-align:center}
+.slot{width:26px;height:26px;border-radius:50%;border:2px dashed #7a521e;transition:.3s}
+.slot.done{background:var(--bg);border-style:solid;transform:scale(1.15) rotate(36deg);clip-path:polygon(50% 0,62% 36%,100% 38%,70% 60%,80% 100%,50% 76%,20% 100%,30% 60%,0 38%,38% 36%)}
+/* weather */
+.phone{position:relative;overflow:hidden;border-radius:30px;padding:22px;background:linear-gradient(#233267,#0d1433);border:1px solid var(--line);min-height:560px}
+#cv5{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.phone>*:not(canvas){position:relative}
+.big-t{font:600 78px/1 "Be Vietnam Pro";margin:6px 0}
+.alert{margin:14px 0;padding:14px;border-radius:16px;background:linear-gradient(135deg,#e5575acc,#f3c871cc);color:#2b0d10;font-weight:700}
+.bar{height:12px;border-radius:9px;background:#fff2;overflow:hidden;margin:4px 0 12px}
+.bar i{display:block;height:100%;width:0;transition:width 2.2s cubic-bezier(.2,.7,.2,1);border-radius:9px}
+.go .bar i{width:var(--w)}
+.hours{display:flex;gap:6px;justify-content:space-between;text-align:center;font-size:13px;margin-top:14px}
+.hours div{flex:1;padding:8px 2px;border-radius:14px;background:#ffffff14}
+.hh{animation:hb 1s infinite;display:inline-block}
+@keyframes hb{20%{transform:scale(1.25)}40%{transform:scale(1)}}
+@media(max-width:560px){.box{grid-template-columns:1fr;justify-items:center}.names{grid-template-columns:1fr}.ticket{grid-template-columns:1fr 92px}}
+@media(prefers-reduced-motion:reduce){.ms,.hh,#disc.spin{animation:none}}
+</style>
+<style>
+/* Giao diện ấm cúng: rượu vang, ánh nến, đèn dây */
+:root{--bg:#1a0b10;--ink:#fbf1df;--mute:#d6bca8;--gold:#ffc872;--red:#e8625a;--pine:#6fcf9f;--glass:rgba(255,226,190,.07);--line:rgba(255,214,160,.24)}
+body{background:radial-gradient(90% 60% at 50% -10%,#5c2028 0,transparent 70%),radial-gradient(70% 50% at 100% 100%,#3a1a36 0,transparent 70%),#1a0b10;background-attachment:fixed}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;filter:blur(6px);background:radial-gradient(circle at 12% 22%,rgba(255,180,90,.13) 0 60px,transparent 62px),radial-gradient(circle at 86% 30%,rgba(255,120,120,.11) 0 90px,transparent 92px),radial-gradient(circle at 70% 82%,rgba(255,200,120,.1) 0 70px,transparent 72px),radial-gradient(circle at 20% 80%,rgba(120,200,160,.08) 0 80px,transparent 82px)}
+main{padding-top:58px}
+.lights{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;height:38px;z-index:2;pointer-events:none;display:flex;justify-content:space-around}
+.lights::before{content:"";position:absolute;left:-2%;right:-2%;top:-14px;height:34px;border-bottom:2px solid #7a4a32;border-radius:50%}
+.lights i{width:10px;height:15px;margin-top:17px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:var(--c);box-shadow:0 0 12px 3px var(--c);animation:bl 2.4s ease-in-out infinite;animation-delay:var(--d)}
+@keyframes bl{50%{opacity:.35;transform:scale(.82)}}
+h1{text-shadow:0 0 28px rgba(255,160,70,.55);letter-spacing:.5px}
+.sub{font-size:17px}
+input[type=text]{background:rgba(255,235,210,.08)}
+input[type=text]:focus{border-color:var(--gold);background:rgba(255,235,210,.13)}
+nav{scrollbar-width:none}
+nav button,.btn{transition:transform .15s,background .2s;background:rgba(255,226,190,.09)}
+nav button:hover,.btn:hover{transform:translateY(-2px);background:rgba(255,200,120,.2)}
+nav button[aria-selected=true],.btn.on{background:linear-gradient(135deg,#ffdc96,#f2a65a);color:#3a1a05;border-color:transparent;box-shadow:0 6px 18px rgba(242,166,90,.35)}
+.pane:not([hidden]){animation:fi .55s ease}
+@keyframes fi{from{opacity:0;transform:translateY(10px)}}
+.panel{border-radius:28px;background:linear-gradient(160deg,rgba(255,226,190,.12),rgba(255,226,190,.04));box-shadow:0 20px 44px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,235,210,.16)}
+.wish{border-left:3px solid var(--gold);padding-left:14px;margin-left:2px}
+#sky{background:linear-gradient(#12081a,#3a1a3a 70%,#6a2a35);box-shadow:0 20px 44px rgba(0,0,0,.38)}
+#mc{background:rgba(26,11,16,.96)}
+#disc{box-shadow:0 0 0 6px #4a2630,0 12px 30px #000a,0 0 40px rgba(255,160,70,.25)}
+.paper{line-height:36px;padding:8px 24px 14px;background:repeating-linear-gradient(#fbf0d6 0 35px,#e8d3a3 35px 36px)}
+.ticket{box-shadow:0 24px 44px #000a,0 0 40px rgba(255,170,80,.22)}
+.phone{background:linear-gradient(#4d2548,#1c0d1c);box-shadow:0 20px 44px rgba(0,0,0,.4)}
+.alert{box-shadow:0 8px 24px rgba(232,98,90,.35)}
+.np{text-align:center;font:700 24px "Dancing Script",cursive;color:var(--gold);margin-bottom:10px}
+.ctl{display:flex;gap:8px;justify-content:center;margin-top:14px}
+.prog{display:flex;align-items:center;gap:10px;margin-top:12px;font-size:13px;color:var(--mute)}
+.prog input{flex:1;accent-color:#ffc872}
+#ly{position:relative}
+#ly h4{margin:12px 0 6px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+#kb{position:relative;display:flex;height:96px;margin-top:16px;border-radius:0 0 12px 12px;overflow:hidden;touch-action:none;box-shadow:0 8px 20px #0008}
+#kb .wk{flex:1;background:linear-gradient(#fffaf0,#efe0bf);border:1px solid #a98a58;border-top:0;cursor:pointer;transition:background .1s}
+#kb .wk.on{background:linear-gradient(#ffd98f,#f2a65a)}
+#kb .bk{position:absolute;top:0;height:60%;background:linear-gradient(#3a2222,#150a0a);border-radius:0 0 5px 5px;z-index:2;cursor:pointer}
+#kb .bk.on{background:linear-gradient(#e8625a,#8a2a2a)}
+#splash{position:fixed;inset:0;z-index:40;display:grid;place-items:center;padding:20px;background:radial-gradient(90% 70% at 50% 20%,#5c2028,#1a0b10 70%);transition:opacity .7s,visibility .7s}
+#splash.gone{opacity:0;visibility:hidden}
+.sp{text-align:center;max-width:420px}
+.sp h2{font:700 clamp(30px,8vw,44px)/1.15 "Dancing Script",cursive;color:var(--gold);margin:8px 0}
+.sp p{color:var(--mute);margin:0 0 20px}
+.env{font-size:84px;line-height:1.2;animation:bob 2.6s ease-in-out infinite;filter:drop-shadow(0 0 24px rgba(255,170,80,.6))}
+@keyframes bob{50%{transform:translateY(-10px) rotate(-4deg)}}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.stats div{padding:10px 12px;border-radius:16px;background:#ffffff14;font-size:13px;color:var(--mute)}
+.stats b{display:block;color:var(--ink);font-size:15px}
+.bc{width:72%;height:34px;background:repeating-linear-gradient(90deg,#2a1a0a 0 2px,transparent 2px 4px,#2a1a0a 4px 5px,transparent 5px 8px,#2a1a0a 8px 11px,transparent 11px 13px)}
+.ts small{font-size:10px;letter-spacing:.08em}
+#sc{color:var(--gold)}
+:root{--b0:#1a0b10;--b1:#5c2028;--b2:#3a1a36}
+html[data-theme=night]{--b0:#0a1024;--b1:#243069;--b2:#3b1f55}
+html[data-theme=pine]{--b0:#07160f;--b1:#17503a;--b2:#3a2a14}
+html{background:var(--b0)}
+body{background:none}
+body::after{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(90% 60% at 50% -10%,var(--b1) 0,transparent 70%),radial-gradient(70% 50% at 100% 100%,var(--b2) 0,transparent 70%),var(--b0)}
+nav{position:sticky;top:calc(env(safe-area-inset-top,0px) + 40px);z-index:6;padding:8px 10px;margin:0 -10px 14px;background:rgba(20,8,14,.62);backdrop-filter:blur(12px);border-radius:20px;border:1px solid var(--line)}
+#splash{background:rgba(20,8,14,.6);backdrop-filter:blur(14px)}
+.names{grid-template-columns:repeat(2,minmax(0,1fr))}
+.names>div{min-width:0}
+.cfg *{box-sizing:border-box}
+.sp h2{text-wrap:balance}
+.themes{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.cd{text-align:center;margin:-8px 0 16px;font-weight:600;color:var(--gold);font-variant-numeric:tabular-nums}
+.fort{margin-top:12px;padding:16px 18px;border-radius:18px;background:linear-gradient(135deg,rgba(255,200,120,.16),rgba(232,98,90,.12));border:1px dashed var(--gold);font:700 24px/1.4 "Dancing Script",cursive;text-align:center}
+.fort.pop{animation:popf .5s ease}
+@keyframes popf{from{opacity:0;transform:scale(.92) rotate(-1deg)}}
+.tm{position:relative}
+.px{position:absolute;top:14px;right:12px;width:62px;height:62px;border-radius:50%;object-fit:cover;border:3px solid #fff8e6;box-shadow:0 3px 10px #0006;transform:rotate(6deg)}
+.has-px .tm h2{padding-right:70px}
+#vz{display:block;width:100%;height:56px;margin-top:14px}
+@media(min-width:900px){main{max-width:880px}canvas.big{height:520px}}
+#letter.open .paper{animation:ink 2.2s ease-out both}
+@keyframes ink{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
+@media(prefers-reduced-motion:reduce){#letter.open .paper,.fort.pop{animation:none}}
+.row{flex-wrap:wrap}
+.ms{animation:none!important}
+.ms .st{display:block;animation:tw2 2.4s ease-in-out infinite;animation-delay:inherit}
+@keyframes tw2{50%{transform:scale(1.25) rotate(18deg);opacity:.75}}
+.cfg{margin-bottom:14px}.cfg summary{cursor:pointer;color:var(--mute);font-size:14px;padding:6px 2px}.cfg .names{margin-top:8px}
+.ts small{white-space:nowrap;font-size:9px}
+.ms small{display:block;max-width:84px;margin:0 auto;font:600 11px/1.15 "Be Vietnam Pro",sans-serif;color:var(--ink);text-shadow:0 1px 4px #000;white-space:normal}
+@media(prefers-reduced-motion:reduce){.ms .st{animation:none}.env{animation:none}#splash{transition:none}}
+.gm{min-height:3.4em;text-align:center;margin:10px 0 0;color:var(--gold);font-weight:600}
+footer{text-align:center;margin-top:34px;color:var(--mute)}
+footer b{display:block;font:700 30px "Dancing Script",cursive;color:var(--gold);text-shadow:0 0 18px rgba(255,160,70,.45)}
+@media(prefers-reduced-motion:reduce){.lights i,.pane:not([hidden]){animation:none}}
+</style>
+</head>
+<body>
+<noscript><p style="padding:24px;text-align:center">Trang thiệp cần bật JavaScript để hiển thị.</p></noscript>
+<div id="splash" role="dialog" aria-modal="true" aria-label="Thiệp Giáng sinh"><div class="sp"><div class="env" aria-hidden="true">💌</div><h2>Có một tấm thiệp<br>Giáng sinh gửi <span data-bl></span></h2><p>từ <span data-al></span>, với tất cả yêu thương</p><button class="btn on" id="op">Mở thiệp</button></div></div>
+<canvas id="sn" aria-hidden="true"></canvas>
+<div class="lights" aria-hidden="true"></div>
+<main>
+<h1>Giáng sinh 2026</h1>
+<p class="sub">Một món quà nhỏ <span data-al></span> gửi <span data-bl></span></p>
+<p class="cd" id="cd"></p>
+<details class="cfg"><summary>✏️ Đổi tên và nơi gặp nhau</summary><div class="names">
+<div><label for="nA">Người gửi</label><input id="nA" type="text" maxlength="24" autocomplete="off" spellcheck="false" value="Cháu"></div>
+<div><label for="nB">Người nhận</label><input id="nB" type="text" maxlength="24" autocomplete="off" spellcheck="false" value="Chú"></div>
+<div><label for="nF">Nơi gặp nhau</label><input id="nF" type="text" maxlength="24" autocomplete="off" spellcheck="false" value="Nơi mình gặp nhau"></div>
+<div><label for="nM">Dòng chữ trên trái tim</label><input id="nM" type="text" maxlength="28" autocomplete="off" spellcheck="false" value="Merry Christmas"></div>
+</div><div class="themes" role="group" aria-label="Chủ đề màu"><button class="btn" data-th="warm">🍷 Ấm cúng</button><button class="btn" data-th="night">🌌 Đêm xanh</button><button class="btn" data-th="pine">🌲 Rừng thông</button></div></details>
+<nav role="tablist">
+<button role="tab" aria-selected="true" data-t="t1">❤️ Trái tim và cây thông</button>
+<button role="tab" aria-selected="false" data-t="t2">✨ Bầu trời sao</button>
+<button role="tab" aria-selected="false" data-t="t3">🎵 Hộp nhạc</button>
+<button role="tab" aria-selected="false" data-t="t4">🚂 Vé Bắc Cực</button>
+<button role="tab" aria-selected="false" data-t="t5">🌡️ Thời tiết trái tim</button>
+</nav>
+
+<section id="t1" class="pane">
+<div class="panel">
+<div class="row"><button class="btn on" id="mh">Trái tim</button><button class="btn" id="mt">Cây thông</button><button class="btn" id="mf">Lò sưởi</button><button class="btn" id="hb" aria-pressed="false">💓 Nghe nhịp tim</button><button class="btn" id="fs" aria-pressed="false" hidden>🔈 Bật tiếng lửa</button></div>
+<canvas id="cv1" class="big" aria-label="Trái tim, cây thông và lò sưởi ghép từ chữ Merry Christmas"></canvas>
+<p class="gm" id="gm" aria-live="polite">Chạm vào trái tim để thả tim bay ♥, hoặc thử Cây thông và Lò sưởi 🔥</p>
+<p class="wish"><b class="hand" style="font-size:28px"><span data-b></span> ơi,</b><br><span data-a></span> chúc <span data-bl></span> một mùa Giáng sinh thật ấm áp: luôn khỏe mạnh, bình an, công việc hanh thông và mỗi sáng thức dậy đều có một lý do để mỉm cười. Cảm ơn <span data-bl></span> đã luôn thương yêu, dìu dắt và là chỗ dựa của <span data-al></span>. Merry Christmas!</p>
+<div class="row" style="margin-top:14px"><button class="btn" id="wf">🎲 Rút một lời chúc</button></div><div class="fort" id="fc" hidden aria-live="polite"></div>
+</div>
+</section>
+
+<section id="t2" class="pane" hidden>
+<p class="sm" style="text-align:center">Chạm vào ngôi sao lớn để mở kỷ niệm. Bấm vào chữ trong thẻ để sửa ngày và lời nhắn, rồi thêm ảnh của hai người.<br><b id="sc">Đã mở 0/5 ngôi sao</b></p>
+<div id="sky"><canvas id="cv2"></canvas>
+<div id="mc" role="dialog" aria-label="Kỷ niệm" hidden>
+<h3 id="mn"></h3>
+<div class="sm" id="md" contenteditable="true"></div>
+<img id="mi" alt="Ảnh kỷ niệm" hidden>
+<p id="mt2" contenteditable="true" style="margin:6px 0"></p>
+<button class="btn" id="mb">Thêm ảnh</button><input id="mf" type="file" accept="image/*" hidden>
+<button class="btn" id="mx">Đóng</button>
+</div></div>
+</section>
+
+<section id="t3" class="pane" hidden>
+<div class="panel">
+<div class="np" id="np">♪ Liên khúc piano Giáng sinh</div>
+<div class="box"><div id="disc"><i>♪</i></div><div id="ly" aria-live="polite"></div></div>
+<div class="ctl"><button class="btn on" id="pl">Phát nhạc</button><button class="btn" id="lt" aria-expanded="false">Mở thư tay</button><button class="btn" id="lp" aria-pressed="false">🔁 Lặp lại</button></div>
+<div class="prog"><span id="tc">0:00</span><input type="range" id="pg" min="0" max="1000" value="0" aria-label="Tua bài"><span id="td">0:00</span></div>
+<div class="prog"><span aria-hidden="true">🔈</span><input type="range" id="vol" min="0" max="100" value="80" aria-label="Âm lượng"></div>
+<canvas id="vz" aria-hidden="true"></canvas>
+<div id="kb" role="group" aria-label="Phím đàn piano, chạm để tự chơi"></div>
+<p class="sm" style="text-align:center">Liên khúc Silent Night, Jingle Bells, We Wish You a Merry Christmas (giai điệu cổ điển, hết bản quyền), lời chúc do <span data-al></span> viết riêng cho <span data-bl></span>. Chạm vào phím đàn để tự chơi nhé.</p>
+<div id="letter"><div class="paper">
+<span data-b></span> thân mến,<br>Năm nay Giáng sinh về sớm hơn mọi khi, vì <span data-al></span> có nhiều điều muốn nói với <span data-bl></span>. Cảm ơn <span data-bl></span> vì những lần lắng nghe <span data-al></span> kể chuyện, vì những lời khuyên thật lòng và những bữa cơm ấm áp. Chúc <span data-bl></span> luôn khỏe mạnh, bình an, công việc thuận lợi và mỗi ngày đều có một lý do để mỉm cười. Mong sang năm mới mình lại có thật nhiều dịp quây quần bên nhau.<br>Yêu thương,<br><span data-a></span> của <span data-bl></span>
+</div></div>
+</div>
+</section>
+
+<section id="t4" class="pane" hidden>
+<div class="stage" id="stg">
+<div class="ticket" id="tk">
+<div class="tm">
+<small>TÀU TỐC HÀNH BẮC CỰC</small><img id="px" class="px" alt="Ảnh hành khách" hidden>
+<h2>Vé một chiều đến Noel</h2>
+<dl>
+<dt>Hành khách</dt><dd><span data-a></span> và <span data-b></span></dd>
+<dt>Khởi hành</dt><dd id="tf"></dd>
+<dt>Điểm đến</dt><dd>Noel 2026 bên nhau</dd>
+<dt>Ngày</dt><dd>24.12.2026, nửa đêm</dd>
+<dt>Toa / Ghế</dt><dd>12 / 25A, 25B</dd>
+</dl>
+</div>
+<div class="ts"><span>Bấm lỗ</span><div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="bc" aria-hidden="true"></div><small>No. 2026-1224</small></div>
+</div>
+<canvas id="cv3"></canvas>
+</div>
+<div class="row" style="margin-top:16px"><button class="btn on" id="pu">Bấm lỗ vé</button><button class="btn" id="pb">📷 Thêm ảnh hành khách</button><input id="pf" type="file" accept="image/*" hidden></div>
+<p class="sm" id="pm" aria-live="polite" style="text-align:center">Di chuột hoặc chạm vào vé để nghiêng. Bấm 5 lần để vé hợp lệ.</p>
+</section>
+
+<section id="t5" class="pane" hidden>
+<div class="phone" id="ph">
+<canvas id="cv5"></canvas>
+<div class="sm" id="clk"></div><div class="sm" id="gr"></div>
+<div style="font-weight:700;font-size:20px">Nơi có <span data-bl></span></div>
+<div class="big-t">15°</div>
+<div>Tuyết Noel rơi nhẹ</div>
+<div class="alert"><span class="hh">❤</span> Nhiệt độ ngoài trời 15°C nhưng trái tim <span data-al></span> luôn 37°C vì có <span data-bl></span>.</div>
+<div class="sm">Ngoài trời 15°C</div><div class="bar"><i style="--w:37%;background:#8ec5ff"></i></div>
+<div class="sm">Trái tim <span data-al></span> 37°C</div><div class="bar"><i style="--w:92%;background:linear-gradient(90deg,#e5575a,#f3c871)"></i></div>
+<div class="hours">
+<div>Bây giờ<br>❄<br>15°<br>❤ 37°</div><div>+1 giờ<br>❄<br>14°<br>❤ 37°</div><div>+2 giờ<br>❄<br>14°<br>❤ 37°</div><div>+3 giờ<br>❄<br>13°<br>❤ 37°</div><div>Sáng mai<br>☃<br>12°<br>❤ 37°</div>
+</div>
+<div class="stats"><div>Cảm giác như<b>Ấm như lò sưởi 🔥</b></div><div>Độ ẩm yêu thương<b>100%</b></div><div>Gió<b>Nhẹ như lời chúc</b></div><div>Tầm nhìn<b>Thấy <span data-bl></span> rõ nhất</b></div><div>Nhịp tim<b id="bpm">72 lần/phút</b></div><div>Áp suất<b>Hạnh phúc cao</b></div></div>
+</div>
+</section>
+<footer><b>Giáng sinh an lành!</b>Gửi <span data-bl></span> với tất cả yêu thương của <span data-al></span>.<small class="sm" style="display:block;margin-top:10px">Mẹo: dùng phím ← → để đổi tab, phím cách để phát hoặc dừng nhạc, phím 1 đến 5 để mở quà.</small><div class="row" style="margin-top:14px"><button class="btn" id="sw" aria-pressed="true">❄ Tuyết: bật</button></div></footer>
+</main>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const lc=s=>/^ch[úuá]/i.test(s)?s[0].toLowerCase()+s.slice(1):s;
+let A='Cháu',B='Chú',F='Nơi mình gặp nhau',M='Merry Christmas',TXT='';
+function fit(c){const d=Math.min(devicePixelRatio||1,2),w=c.clientWidth,h=c.clientHeight;if(c.width!==Math.round(w*d)||c.height!==Math.round(h*d)){c.width=Math.round(w*d);c.height=Math.round(h*d)}const x=c.getContext('2d');x.setTransform(d,0,0,d,0,0);return[x,w,h]}
+const LY=['Giáng sinh về, cháu gửi chú lời yêu thương','Chúc chú khỏe mạnh, bình an mỗi ngày','Công việc hanh thông, tiền vào như nước','Nụ cười luôn nở, lòng chẳng muộn phiền','Cảm ơn chú đã luôn che chở cho cháu','Như ngọn đèn ấm giữa đêm đông lạnh giá','Noel 2026 này mình bên nhau thật vui','Cháu chúc chú một mùa đông ấm áp nhé!'];
+function bind(){A=$('#nA').value.trim()||'Cháu';B=$('#nB').value.trim()||'Chú';F=$('#nF').value.trim()||'Nơi mình gặp nhau';M=$('#nM').value.trim()||'Merry Christmas';
+$$('[data-a]').forEach(e=>e.textContent=A);$$('[data-al]').forEach(e=>e.textContent=lc(A));$$('[data-b]').forEach(e=>e.textContent=B);$$('[data-bl]').forEach(e=>e.textContent=lc(B));
+$('#tf').textContent=F;try{localStorage.setItem('noel26',JSON.stringify([A,B,F,M]))}catch(e){}TXT=M.toUpperCase()+' ♥ '+A.toUpperCase()+' ♥ '+B.toUpperCase()+' ♥ ';
+const sw=(t)=>t.replace(/chú(?![a-zà-ỹ])/g,lc(B)).replace(/cháu(?![a-zà-ỹ])/g,lc(A)).replace(/^Cháu(?![a-zà-ỹ])/,A);
+buildLy(sw)}
+$$('.names input').forEach(i=>i.oninput=bind);
+
+/* heart + tree */
+let mode='heart';
+const HC=(()=>{const N=1400,r=[];for(let i=0;i<=N;i++){const t=i/N*6.2832,X=16*Math.sin(t)**3,Y=13*Math.cos(t)-5*Math.cos(2*t)-2*Math.cos(3*t)-Math.cos(4*t)+2.5;r.push([X/16.5,-Y/16.5])}
+const c=[0];for(let i=1;i<=N;i++)c.push(c[i-1]+Math.hypot(r[i][0]-r[i-1][0],r[i][1]-r[i-1][1]));const L=c[N],M=900,p=[];let j=0;
+for(let i=0;i<M;i++){const d=i/M*L;while(c[j+1]<d)j++;const f=(d-c[j])/(c[j+1]-c[j]);p.push([r[j][0]+(r[j+1][0]-r[j][0])*f,r[j][1]+(r[j+1][1]-r[j][1])*f])}return{p,L,M,r}})();
+const HP=Array.from({length:620},()=>{const q=HC.p[Math.floor(Math.random()*HC.M)],k=Math.sqrt(Math.random())*.74;return{x:q[0]*k,y:q[1]*k,h:335+Math.random()*32,s:Math.random()*2+.6,p:Math.random()*6.3}});
+const MH=Array.from({length:14},()=>({a:Math.random(),x:(Math.random()-.5)*1.5,v:.002+Math.random()*.003,s:.6+Math.random()}));
+function ring(x,S,k,fs,dir,s,col){const len=TXT.length,per=HC.L*k*S,n=Math.max(8,Math.floor(per/(fs*.9))),sp=per/n,off=dir*s*38;
+x.font=`700 ${fs}px "Be Vietnam Pro",sans-serif`;
+for(let j=0;j<n;j++){const f=(((j*sp+off)/per)%1+1)%1,i=Math.floor(f*HC.M),a=HC.p[i],b=HC.p[(i+2)%HC.M],c=HC.p[(i+HC.M-2)%HC.M];
+x.save();x.translate(a[0]*k*S,a[1]*k*S);x.rotate(Math.atan2(b[1]-c[1],b[0]-c[0]));x.fillStyle=col(j);x.fillText(TXT[j%len],0,0);x.restore()}}
+function drawHeart(t){const[x,w,h]=fit($('#cv1'));x.clearRect(0,0,w,h);const s=t/1000,B0=Math.min(w,h)/2*.85;
+x.textAlign='center';x.textBaseline='middle';
+CW=w;CH=h;if(mode==='tree')return drawTree(x,w,h,s,B0*1.03);if(mode==='fire')return drawFire(x,w,h,s,B0*1.03);
+const p=Math.pow(Math.max(0,Math.sin(s*5.2)),6)+.6*Math.pow(Math.max(0,Math.sin(s*5.2-.9)),6),S=B0*(1+(rm?.02:.07)*p);if(HBS){const k=Math.floor((s*5.2-1.5708)/6.2832);if(k!==HBK){HBK=k;thump(1);setTimeout(()=>thump(.6),170)}}
+x.save();x.translate(w/2,h/2);
+const g=x.createRadialGradient(0,0,0,0,0,S*1.35);g.addColorStop(0,`rgba(255,70,110,${.3+.22*p})`);g.addColorStop(1,'rgba(255,70,110,0)');x.fillStyle=g;x.fillRect(-S*1.5,-S*1.5,S*3,S*3);
+x.globalCompositeOperation='lighter';
+HP.forEach(q=>{const tw=.5+.5*Math.sin(s*2.2+q.p);x.fillStyle=`hsla(${q.h},95%,${58+tw*16}%,${.3+.5*tw})`;x.beginPath();x.arc(q.x*S,q.y*S,q.s*(1+p*.8),0,6.3);x.fill()});
+x.globalCompositeOperation='source-over';
+ring(x,S,.84,Math.max(8,S/20),-1,s,j=>`rgba(243,200,113,${.7+.3*Math.sin(s*3+j)})`);
+ring(x,S,1.05,Math.max(11,S/11),1,s,j=>`hsl(${340+(j*7)%30} 90% ${72+8*Math.sin(s*2+j*.5)}%)`);
+MH.forEach(m=>{m.a+=m.v;if(m.a>1)m.a=0;x.globalAlpha=Math.sin(m.a*3.14)*.75;x.fillStyle='#ff8fae';x.font=`${S*.13*m.s}px serif`;x.fillText('♥',m.x*S*.8,S*.95-m.a*S*2.3)});
+x.globalAlpha=1;x.shadowColor='#ff4f86';x.shadowBlur=18;x.fillStyle='#fff';x.font=`700 ${S*.19}px "Dancing Script",cursive`;x.fillText(M,0,-S*.08,S*1.3);
+x.fillStyle='#f3c871';x.font=`700 ${S*.14}px "Dancing Script",cursive`;x.fillText(A+' ♥ '+B,0,S*.14,S*1.2);x.shadowBlur=0;for(let i=BH.length;i--;){const b=BH[i];b.x+=b.vx;b.y+=b.vy;b.vx*=.98;b.l-=.014;if(b.l<=0){BH.splice(i,1);continue}x.globalAlpha=b.l;x.fillStyle='#ff9bb8';x.font=`${S*.12*b.s}px serif`;x.fillText('♥',b.x,b.y)}x.globalAlpha=1;x.restore()}
+const TI=[[-.8,-.3,.27],[-.56,-.02,.4],[-.3,.3,.52],[-.04,.62,.64]],
+OR=[[.03,-.5],[-.08,-.38],[-.18,-.2],[.14,-.28],[0,-.1],[-.2,.02],[.18,0],[-.05,.15],[.3,.2],[-.3,.24],[-.33,.34],[.28,.38],[0,.45],[-.3,.55],[.4,.5]],
+OC=['#ff5a5f','#f3c871','#6ea8ff','#ff8fd0','#9af0c4'];
+function drawTree(x,w,h,s,S){x.save();x.translate(w/2,h/2);
+const g=x.createRadialGradient(0,0,0,0,0,S*1.2);g.addColorStop(0,'rgba(88,199,150,.2)');g.addColorStop(1,'rgba(88,199,150,0)');x.fillStyle=g;x.fillRect(-S*1.3,-S*1.3,S*2.6,S*2.6);
+x.fillStyle='#7a4e2a';x.fillRect(-.07*S,.6*S,.14*S,.24*S);
+const fs=Math.max(9,S/17),len=TXT.length;
+for(let t=3;t>=0;t--){const[y0,y1,hw]=TI[t];x.beginPath();x.moveTo(0,y0*S);x.lineTo(hw*S,y1*S);
+for(let i=0;i<5;i++)x.quadraticCurveTo(hw*(1-2*(i+.5)/5)*S,(y1+.07)*S,hw*(1-2*(i+1)/5)*S,y1*S);
+x.closePath();const gr=x.createLinearGradient(0,y0*S,0,y1*S);gr.addColorStop(0,'#2fa36f');gr.addColorStop(1,'#0c4a3a');x.fillStyle=gr;x.fill();x.strokeStyle='rgba(180,255,215,.35)';x.lineWidth=1.2;x.stroke();
+x.font=`600 ${fs}px "Be Vietnam Pro",sans-serif`;
+for(let r=1;r<=5;r++){const f=r/6,y=y0+(y1-y0)*f,hh=hw*f*.86,cnt=Math.max(2,Math.floor(hh*2*S/(fs*.95)));
+for(let c=0;c<cnt;c++){x.fillStyle=`rgba(190,255,220,${.3+.3*Math.sin(s*3+c+r)})`;x.fillText(TXT[(c+r*5+t*3+Math.floor(s*5))%len],(-hh+c/(cnt-1)*hh*2)*S,y*S)}}}
+x.font=`700 ${Math.max(12,S/12)}px "Dancing Script",cursive`;
+const gp=u=>{const y=-.76+u*1.4,e=(.1+(y+.8)/1.4*.5)*.92;return[e*Math.sin(u*6.2832*3.5),y]};
+for(let j=0;j<44;j++){const u=(j/44+s*.03)%1,a=gp(u),b=gp(u+.003),c=gp(Math.max(0,u-.003));
+x.save();x.translate(a[0]*S,a[1]*S);x.rotate(Math.atan2(b[1]-c[1],b[0]-c[0]));x.globalAlpha=Math.pow(Math.sin(u*3.1416),.5);x.fillStyle='#f3c871';x.fillText(TXT[j%len],0,0);x.restore()}
+TI.forEach(([y0,y1,hw],t)=>{for(let i=0;i<5;i++){const lx=hw*(1-2*(i+.5)/5),k=.5+.5*Math.sin(s*3+i*1.3+t),col=OC[(i+t)%5];x.fillStyle=col;x.globalAlpha=.4+.6*k;x.shadowColor=col;x.shadowBlur=10*k;x.beginPath();x.arc(lx*S,(y1+.04)*S,S*.012,0,6.3);x.fill()}});x.shadowBlur=0;x.globalAlpha=1;
+OR.forEach((o,i)=>{const col=OC[i%5],k=.5+.5*Math.sin(s*3+i*1.7);x.shadowColor=col;x.shadowBlur=6+14*k;x.fillStyle=col;x.beginPath();x.arc(o[0]*S,o[1]*S,S*.028,0,6.3);x.fill();x.shadowBlur=0;x.fillStyle='rgba(255,255,255,.7)';x.beginPath();x.arc(o[0]*S-S*.008,o[1]*S-S*.008,S*.008,0,6.3);x.fill()});
+x.save();x.translate(0,-.88*S);const R=S*.1*(1+.08*Math.sin(s*4));x.strokeStyle='rgba(255,226,140,.55)';x.lineWidth=1.5;
+for(let i=0;i<8;i++){const a=s*.5+i*Math.PI/4;x.beginPath();x.moveTo(Math.cos(a)*R*1.3,Math.sin(a)*R*1.3);x.lineTo(Math.cos(a)*R*(1.9+.5*Math.sin(s*3+i)),Math.sin(a)*R*(1.9+.5*Math.sin(s*3+i)));x.stroke()}
+x.rotate(Math.sin(s)*.12);x.shadowColor='#f3c871';x.shadowBlur=30;x.fillStyle='#ffd978';x.beginPath();
+for(let i=0;i<10;i++){const r=i%2?R*.45:R,a=-Math.PI/2+i*Math.PI/5;x.lineTo(Math.cos(a)*r,Math.sin(a)*r)}x.closePath();x.fill();x.restore();x.fillStyle='rgba(255,246,235,.14)';x.beginPath();x.ellipse(0,.99*S,.95*S,.09*S,0,0,6.3);x.fill();drawGifts(x,S,s);x.restore()}
+/* hộp quà dưới gốc cây */
+let CW=0,CH=0,NOW=0;const GR=[],OP=[0,0,0,0,0],SPK=[];
+const GF=[[-.58,.98,.26,.2,'#d94452','#ffd978'],[-.29,.98,.2,.16,'#3f7fd0','#fbe9c8'],[.3,.98,.24,.24,'#2f9e6e','#ff8fa8'],[.58,.98,.2,.15,'#a24bd0','#ffd978'],[.02,1.02,.16,.12,'#f2a65a','#d94452']];
+const GM=['Quà sức khỏe: {a} chúc {b} luôn khỏe mạnh và ngủ thật ngon mỗi đêm.','Quà bình an: mong mọi lo toan của {b} nhẹ đi như những bông tuyết.','Quà may mắn: công việc suôn sẻ, đi đến đâu {b} cũng gặp điều tốt lành.','Quà tiếng cười: {b} luôn vui vẻ, và có {a} cười cùng {b}.','Quà yêu thương: cảm ơn {b} đã luôn ở bên cạnh {a}.'];
+function drawGifts(x,S,s){NOW=s;
+GF.forEach((g,i)=>{const[cx,by,gw,gh,c1,c2]=g,W=gw*S,H=gh*S,lh=H*.26,o=OP[i]?Math.min(1,(s-OP[i])*3):0,sk=!OP[i]&&((s+i*1.3)%4<.35)?Math.sin(s*40)*.03:0;
+x.save();x.translate(cx*S,by*S);x.rotate(sk);
+if(OP[i]){const gl=x.createRadialGradient(0,-H,0,0,-H,S*.3);gl.addColorStop(0,'rgba(255,230,150,.6)');gl.addColorStop(1,'rgba(255,230,150,0)');x.fillStyle=gl;x.fillRect(-S*.3,-H-S*.3,S*.6,S*.6)}
+x.fillStyle=c1;x.fillRect(-W/2,-(H-lh),W,H-lh);
+let sh=x.createLinearGradient(-W/2,0,W/2,0);sh.addColorStop(0,'rgba(255,255,255,.2)');sh.addColorStop(1,'rgba(0,0,0,.32)');x.fillStyle=sh;x.fillRect(-W/2,-(H-lh),W,H-lh);
+x.fillStyle=c2;x.fillRect(-W*.09,-(H-lh),W*.18,H-lh);
+x.save();x.translate(0,-o*H*.55);x.rotate(-o*.22);
+x.fillStyle=c1;x.fillRect(-W*.56,-H,W*1.12,lh);x.fillStyle=sh;x.fillRect(-W*.56,-H,W*1.12,lh);x.fillStyle=c2;x.fillRect(-W*.09,-H,W*.18,lh);
+x.beginPath();x.ellipse(-W*.15,-H-lh*.3,W*.14,lh*.6,-.5,0,6.3);x.ellipse(W*.15,-H-lh*.3,W*.14,lh*.6,.5,0,6.3);x.fillStyle=c2;x.fill();x.strokeStyle='rgba(0,0,0,.25)';x.lineWidth=1;x.stroke();
+x.beginPath();x.arc(0,-H-lh*.2,W*.05,0,6.3);x.fillStyle=c2;x.fill();x.stroke();x.restore();
+GR[i]={x:CW/2+cx*S-W*.56,y:CH/2+by*S-H-lh*.9-(o?H*.5:0),w:W*1.12,h:H+lh*.9};x.restore()});
+for(let i=SPK.length;i--;){const p=SPK[i];p.x+=p.vx;p.y+=p.vy;p.vy+=.04;p.l-=.016;if(p.l<=0){SPK.splice(i,1);continue}x.globalAlpha=p.l;x.fillStyle='#ffe28a';x.fillRect(p.x-1.5,p.y-1.5,3,3)}x.globalAlpha=1}
+const hit=e=>{const r=$('#cv1').getBoundingClientRect(),px=e.clientX-r.left,py=e.clientY-r.top;return mode==='heart'?-1:GR.findIndex(g=>g&&px>=g.x&&px<=g.x+g.w&&py>=g.y&&py<=g.y+g.h)};
+$('#cv1').addEventListener('pointermove',e=>$('#cv1').style.cursor=hit(e)>=0?'pointer':'default');
+$('#cv1').addEventListener('click',e=>{const i=hit(e);if(i<0){if(mode==='heart')spawnHearts(e);return}const g=GR[i];
+if(!OP[i]){OP[i]=NOW;for(let k=0;k<30;k++){const a=Math.random()*6.283,v=1+Math.random()*3;SPK.push({x:g.x+g.w/2-CW/2,y:g.y-CH/2,vx:Math.cos(a)*v,vy:Math.sin(a)*v-2,l:1})}}
+const n=OP.filter(Boolean).length;if(n===5&&!OP.done){OP.done=1;for(let k=0;k<140;k++)SPK.push({x:(Math.random()-.5)*CW,y:-CH/2,vx:(Math.random()-.5)*1.5,vy:1+Math.random()*2.5,l:1.6})}$('#gm').textContent='🎁 '+GM[i].replace(/\{b\}/g,lc(B)).replace(/\{a\}/g,lc(A))+' ('+n+'/5)'+(n===5?' Đã mở hết quà. Giáng sinh an lành!':'')});
+/* lò sưởi */
+const FP=Array.from({length:120},()=>({l:Math.random(),x:(Math.random()-.5)*.8,v:.5+Math.random()*.6,p:Math.random()*6.3}));
+function drawFire(x,w,h,s,S){x.save();x.translate(w/2,h/2);x.beginPath();x.roundRect?x.roundRect(-w/2,-h/2,w,h,22):x.rect(-w/2,-h/2,w,h);x.clip();
+const fl=.85+.15*Math.sin(s*9)*Math.sin(s*5.3);let g=x.createLinearGradient(0,-h/2,0,h/2);g.addColorStop(0,'#3d1819');g.addColorStop(1,'#1d0c10');x.fillStyle=g;x.fillRect(-w/2,-h/2,w,h);
+x.fillStyle='#74332a';x.fillRect(-.8*S,-.45*S,1.6*S,1.2*S);x.strokeStyle='rgba(20,5,5,.35)';x.lineWidth=1;x.beginPath();
+for(let r=0;r<20;r++){const y=-.45*S+r*.06*S;x.moveTo(-.8*S,y);x.lineTo(.8*S,y);for(let c=(r%2)*.08;c<1.6;c+=.16){x.moveTo((-.8+c)*S,y);x.lineTo((-.8+c)*S,y+.06*S)}}x.stroke();
+const op=()=>{x.beginPath();x.moveTo(-.5*S,.75*S);x.lineTo(-.5*S,-.05*S);x.quadraticCurveTo(-.5*S,-.22*S,-.33*S,-.22*S);x.lineTo(.33*S,-.22*S);x.quadraticCurveTo(.5*S,-.22*S,.5*S,-.05*S);x.lineTo(.5*S,.75*S);x.closePath()};
+op();g=x.createRadialGradient(0,.6*S,0,0,.4*S,.8*S);g.addColorStop(0,'#5a1a08');g.addColorStop(1,'#0b0406');x.fillStyle=g;x.fill();
+x.save();op();x.clip();
+x.fillStyle='#4a2a16';x.save();x.translate(-.05*S,.69*S);x.rotate(-.06);x.fillRect(-.36*S,-.04*S,.72*S,.08*S);x.restore();
+x.fillStyle='#5b341b';x.save();x.translate(.05*S,.62*S);x.rotate(.1);x.fillRect(-.3*S,-.04*S,.6*S,.08*S);x.restore();
+x.fillStyle=`rgba(255,110,30,${.55*fl})`;x.beginPath();x.ellipse(0,.72*S,.4*S,.05*S,0,0,6.3);x.fill();
+x.globalCompositeOperation='lighter';
+FP.forEach(f=>{f.l+=.011*f.v;if(f.l>1){f.l=0;f.x=(Math.random()-.5)*.8}const l=f.l,px=(f.x*(1-l*.75)+Math.sin(s*6+f.p)*.05*l)*S,py=(.66-l*.78)*S,r=((1-l)*.085+.012)*S;x.fillStyle=`hsla(${58-l*52},100%,${68-l*24}%,${(1-l)*.3})`;x.beginPath();x.arc(px,py,r,0,6.3);x.fill()});
+x.globalCompositeOperation='source-over';x.restore();
+g=x.createLinearGradient(0,.8*S,0,1.2*S);g.addColorStop(0,'#4a2416');g.addColorStop(1,'#26110c');x.fillStyle=g;x.fillRect(-w/2,.8*S,w,h);x.fillStyle='#8a6a58';x.fillRect(-.9*S,.75*S,1.8*S,.05*S);
+g=x.createLinearGradient(0,-.58*S,0,-.45*S);g.addColorStop(0,'#9a6a46');g.addColorStop(1,'#5a3320');x.fillStyle=g;x.fillRect(-.95*S,-.58*S,1.9*S,.13*S);x.fillStyle='rgba(255,230,190,.28)';x.fillRect(-.95*S,-.58*S,1.9*S,2);
+[-.72,.72].forEach((cx,i)=>{x.fillStyle='#f6ecd6';x.fillRect((cx-.025)*S,-.7*S,.05*S,.12*S);const fk=1+.2*Math.sin(s*11+i*2);x.shadowColor='#ffb347';x.shadowBlur=18;x.fillStyle='#ffd27a';x.beginPath();x.ellipse(cx*S,-.735*S,.014*S*fk,.032*S*fk,0,0,6.3);x.fill();x.shadowBlur=0});
+x.fillStyle='#ffc872';x.font=`700 ${S*.15}px "Dancing Script",cursive`;x.fillText(M,0,-.74*S,S);
+[[-.66,'#c8353d',A],[.66,'#2f8f66',B]].forEach(([cx,c,lab],i)=>{x.save();x.translate(cx*S,-.45*S);x.rotate(Math.sin(s*1.6+i*2)*.05);x.fillStyle=c;x.beginPath();x.moveTo(-.07*S,0);x.lineTo(.07*S,0);x.lineTo(.07*S,.2*S);x.lineTo(.17*S,.24*S);x.quadraticCurveTo(.2*S,.31*S,.1*S,.32*S);x.lineTo(-.05*S,.32*S);x.quadraticCurveTo(-.09*S,.31*S,-.07*S,.25*S);x.closePath();x.fill();
+x.fillStyle='#fff6e6';x.fillRect(-.085*S,-.01*S,.17*S,.06*S);x.fillStyle='#7a2a2a';x.font=`700 ${S*.04}px "Be Vietnam Pro",sans-serif`;x.fillText(lab,0,.02*S,.15*S);x.restore()});
+drawGifts(x,S,s);
+x.globalCompositeOperation='lighter';g=x.createRadialGradient(0,.5*S,0,0,.5*S,S*1.3);g.addColorStop(0,`rgba(255,130,40,${.22*fl})`);g.addColorStop(1,'rgba(255,130,40,0)');x.fillStyle=g;x.fillRect(-w/2,-h/2,w,h);x.globalCompositeOperation='source-over';x.restore()}
+const setM=m=>{mode=m;$('#hb').hidden=m!=='heart';if(m!=='fire'&&FSND)fireSound(false);$('#fs').hidden=m!=='fire';[['heart','#mh'],['tree','#mt'],['fire','#mf']].forEach(([k,id])=>$(id).classList.toggle('on',k===m));$('#gm').textContent=m==='heart'?'Chạm vào trái tim để thả tim bay ♥, hoặc thử Cây thông và Lò sưởi 🔥':'Chạm hoặc nhấn phím 1–5 để mở quà 🎁 ('+OP.filter(Boolean).length+'/5)'};$('#mh').onclick=()=>setM('heart');$('#mf').onclick=()=>setM('fire');
+$('#mt').onclick=()=>setM('tree');
+
+/* star map */
+const MS=[
+{x:15,y:36,n:'Ngày đầu gặp chú',d:'dd/mm/yyyy (bấm để sửa)',t:'Cháu vẫn nhớ nụ cười hiền của chú hôm ấy.'},
+{x:38,y:66,n:'Buổi đi chơi đầu tiên',d:'dd/mm/yyyy (bấm để sửa)',t:'Hôm đó chú dẫn cháu đi chơi và mua cho cháu món cháu thích.'},
+{x:58,y:28,n:'Lần chú dạy cháu điều hay',d:'dd/mm/yyyy (bấm để sửa)',t:'Lời chú nói hôm đó, cháu giữ mãi trong lòng.'},
+{x:80,y:62,n:'Giáng sinh bên nhau',d:'dd/mm/yyyy (bấm để sửa)',t:'Có chú, Noel nào cũng ấm áp.'},
+{x:88,y:20,n:'Noel 2026',d:'24/12/2026',t:'Cháu chúc chú thật nhiều sức khỏe và hạnh phúc!'}];
+let cur=0;const sky=$('#sky'),SS=Array.from({length:130},()=>({x:Math.random(),y:Math.random(),r:Math.random()*1.4+.3,p:Math.random()*6.3}));
+MS.forEach((m,i)=>{const b=document.createElement('button');b.className='ms';b.style.cssText=`left:${m.x}%;top:${m.y}%;animation-delay:${i*.4}s`;b.innerHTML='<span class="st">✦</span><small></small>';b.lastChild.textContent=m.n;b.setAttribute('aria-label',m.n);b.title=m.n;b.onclick=()=>{cur=i;lastStar=b;showMs()};sky.append(b)});
+function showMs(){VIS.add(cur);$('#sc').textContent='Đã mở '+VIS.size+'/5 ngôi sao'+(VIS.size===5?', bạn đã khám phá hết bầu trời kỷ niệm!':'');const m=MS[cur];$('#mn').textContent=m.n;$('#md').textContent=m.d;$('#mt2').textContent=m.t;$('#mi').hidden=!m.img;if(m.img)$('#mi').src=m.img;$('#mc').hidden=false;$('#mx').focus({preventScroll:true})}
+$('#md').onblur=()=>MS[cur].d=$('#md').textContent;$('#mt2').onblur=()=>MS[cur].t=$('#mt2').textContent;$('#mx').onclick=()=>$('#mc').hidden=true;
+$('#mf').onchange=e=>{const f=e.target.files[0];if(f){MS[cur].img=URL.createObjectURL(f);showMs()}};
+function drawSky(t){const[x,w,h]=fit($('#cv2'));x.clearRect(0,0,w,h);x.fillStyle='#fff';SS.forEach(s=>{x.globalAlpha=.35+.65*Math.abs(Math.sin(t/900+s.p));x.beginPath();x.arc(s.x*w,s.y*h,s.r,0,6.3);x.fill()});
+x.globalAlpha=.4;x.strokeStyle='#f3c871';x.setLineDash([4,7]);x.beginPath();MS.forEach((m,i)=>x[i?'lineTo':'moveTo'](m.x/100*w,m.y/100*h));x.stroke();x.setLineDash([]);x.globalAlpha=1;
+const mr=Math.min(w,h)*.05,mx=w*.09,my=h*.13;x.save();x.fillStyle='#fff3cf';x.shadowColor='#ffd98f';x.shadowBlur=24;x.beginPath();x.arc(mx,my,mr,0,6.3);x.fill();x.shadowBlur=0;x.globalCompositeOperation='destination-out';x.beginPath();x.arc(mx+mr*.5,my-mr*.15,mr*.85,0,6.3);x.fill();x.restore();{const gl=x.createRadialGradient(mx,my,mr*.8,mx,my,mr*3.2);gl.addColorStop(0,'rgba(255,230,170,.22)');gl.addColorStop(1,'rgba(255,230,170,0)');x.fillStyle=gl;x.fillRect(mx-mr*3.2,my-mr*3.2,mr*6.4,mr*6.4)}
+if(!SH.on&&Math.random()<.004)Object.assign(SH,{on:1,x:w*(.3+Math.random()*.5),y:h*Math.random()*.3,l:0});
+if(SH.on){SH.l+=.022;const px=SH.x-SH.l*w*.35,py=SH.y+SH.l*h*.2,g=x.createLinearGradient(px,py,px+w*.12,py-h*.07);g.addColorStop(0,'rgba(255,255,255,'+(1-SH.l)+')');g.addColorStop(1,'rgba(255,255,255,0)');x.strokeStyle=g;x.lineWidth=2;x.beginPath();x.moveTo(px,py);x.lineTo(px+w*.12,py-h*.07);x.stroke();if(SH.l>=1)SH.on=0}}
+
+/* piano: liên khúc Giáng sinh (nhạc cổ điển, đã hết bản quyền) */
+let AN,AC,MG,RV,UB,BUS,T0=0,PL=false,PA=false,NI=0,EVT=[],SEC=[],LN=[],TOT=0,raf,drag=false,lastLine=null;
+const KE=new Map();
+const CHD={C:[48,55,60,64],F:[41,53,57,60],G:[43,55,59,62],D:[50,57,62,66]},NN={C:0,D:2,E:4,F:5,G:7,A:9,B:11};
+const mid=s=>{const m=s.match(/^([A-G])(#?)(\d)$/);return 12*(+m[3]+1)+NN[m[1]]+(m[2]?1:0)};
+const PCS=[
+{n:'Silent Night',ts:3,spb:.8,pre:0,sh:0,st:'arp',
+mel:'G4:1.5 A4:.5 G4:1 E4:3 G4:1.5 A4:.5 G4:1 E4:3 D5:2 D5:1 B4:3 C5:2 C5:1 G4:3 A4:2 A4:1 C5:1.5 B4:.5 A4:1 G4:1.5 A4:.5 G4:1 E4:3 A4:2 A4:1 C5:1.5 B4:.5 A4:1 G4:1.5 A4:.5 G4:1 E4:3 C4:3',
+ch:'C C C C G G C C F F C C F F C C C',
+ly:['Đêm nay yên ắng, tuyết rơi ngoài hiên','Cháu gửi đến chú lời chúc thật hiền','Chúc chú bình an, mỗi ngày an nhiên','Sức khỏe dồi dào, tim ấm bên đèn','Cảm ơn chú đã bên cháu những năm qua','Như ngọn nến nhỏ giữa đêm sương sa','Mong mùa Giáng sinh này thật êm đềm','Cho chú ngủ ngon, giấc mơ ngọt mềm']},
+{n:'Jingle Bells',ts:4,spb:.4,pre:0,sh:12,st:'stride',
+mel:'E4:1 E4:1 E4:2 E4:1 E4:1 E4:2 E4:1 G4:1 C4:1.5 D4:.5 E4:4 F4:1 F4:1 F4:1.5 F4:.5 F4:1 E4:1 E4:1 E4:.5 E4:.5 E4:1 D4:1 D4:1 E4:1 D4:2 G4:2 E4:1 E4:1 E4:2 E4:1 E4:1 E4:2 E4:1 G4:1 C4:1.5 D4:.5 E4:4 F4:1 F4:1 F4:1 F4:1 F4:1 E4:1 E4:1 E4:1 G4:1 G4:1 F4:1 D4:1 C4:4',
+ch:'C C C C F F C G C C C C F C G C',
+ly:['Giáng sinh về, cháu gửi chú lời yêu thương','Chúc chú khỏe mạnh, bình an mỗi ngày','Công việc hanh thông, tiền vào như nước','Nụ cười luôn nở, lòng chẳng muộn phiền','Cảm ơn chú đã luôn che chở cho cháu','Như ngọn đèn ấm giữa đêm đông lạnh giá','Noel 2026 này mình bên nhau thật vui','Cháu chúc chú một mùa đông ấm áp nhé!']},
+{n:'We Wish You a Merry Christmas',ts:3,spb:.42,pre:1,sh:12,st:'waltz',
+mel:'D4:1 G4:1 G4:.5 A4:.5 G4:.5 F#4:.5 E4:1 E4:1 E4:1 A4:1 A4:.5 B4:.5 A4:.5 G4:.5 F#4:1 D4:1 D4:1 B4:1 B4:.5 C5:.5 B4:.5 A4:.5 G4:1 E4:1 D4:.5 D4:.5 E4:1 A4:1 F#4:1 G4:3 G4:1 G4:.5 A4:.5 G4:.5 F#4:.5 E4:1 E4:1 E4:1 A4:1 A4:.5 B4:.5 A4:.5 G4:.5 F#4:1 D4:1 D4:1 B4:1 B4:.5 C5:.5 B4:.5 A4:.5 G4:1 E4:1 D4:.5 D4:.5 E4:1 A4:1 F#4:1 G4:3',
+ch:'G C D D G C D G G C D D G C D G',
+ly:['Cháu chúc chú Giáng sinh vui vẻ','Chúc chú một năm mới an khang','Gia đình sum vầy, ấm áp mọi nhà','Tiền bạc đầy túi, nụ cười đầy tim','Cảm ơn chú vì tất cả yêu thương','Noel 2026, mình luôn bên nhau!']}];
+function build(){EVT=[];SEC=[];let T=1.4;
+PCS.forEach(p=>{let b=0;p.mel.split(' ').forEach(tok=>{const[n,d]=tok.split(':'),dd=parseFloat(d);EVT.push({t:T+b*p.spb,d:dd*p.spb,m:mid(n)+p.sh,v:.36});b+=dd});
+p.ch.split(' ').forEach((c,k)=>{const bs=p.pre+k*p.ts;if(bs>=b)return;const ch=CHD[c],at=(beat,ms,v,d)=>ms.forEach(m=>EVT.push({t:T+(bs+beat)*p.spb,d:d*p.spb,m,v}));
+if(p.st==='arp'){at(0,[ch[0]],.2,3);at(1,[ch[2]],.12,1);at(2,[ch[3]],.12,1)}
+else if(p.st==='waltz'){at(0,[ch[0]],.2,1.5);at(1,[ch[2],ch[3]],.1,1);at(2,[ch[2],ch[3]],.1,1)}
+else{at(0,[ch[0]],.2,1.5);at(1,[ch[2],ch[3]],.1,1);at(2,[ch[1]],.14,1);at(3,[ch[2],ch[3]],.1,1)}});
+SEC.push({n:p.n,s:T,e:T+b*p.spb,ly:p.ly});T+=b*p.spb+1.5});
+TOT=T-.3;EVT.sort((a,b)=>a.t-b.t)}
+function buildLy(sw){const ly=$('#ly');ly.innerHTML='';LN=[];
+SEC.forEach(sc=>{const h=document.createElement('h4');h.textContent='♪ '+sc.n;ly.append(h);const n=sc.ly.length,len=(sc.e-sc.s+1)/n;
+sc.ly.forEach((l,i)=>{const p=document.createElement('p');sw(l).split(' ').forEach(w=>{const s=document.createElement('span');s.textContent=w+' ';p.append(s)});ly.append(p);LN.push({t0:sc.s+i*len,t1:sc.s+(i+1)*len,el:p})})})}
+function mkBus(){const b=AC.createGain();b.connect(MG);b.connect(RV);return b}
+function ensureAC(){if(AC)return;AC=new(window.AudioContext||window.webkitAudioContext)();MG=AC.createGain();MG.gain.value=$('#vol').value/100;MG.connect(AC.destination);AN=AC.createAnalyser();AN.fftSize=2048;AN.smoothingTimeConstant=.8;MG.connect(AN);
+const len=Math.floor(AC.sampleRate*2.4),ib=AC.createBuffer(2,len,AC.sampleRate);for(let c=0;c<2;c++){const d=ib.getChannelData(c);for(let i=0;i<len;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/len,2.6)}
+RV=AC.createConvolver();RV.buffer=ib;const wg=AC.createGain();wg.gain.value=.3;RV.connect(wg);wg.connect(MG);UB=mkBus()}
+function piano(m,t,d,v,bus){const f=440*2**((m-69)/12),L=Math.min(d+.8,4.2)+(m<52?.8:0),lp=AC.createBiquadFilter();lp.type='lowpass';
+lp.frequency.setValueAtTime(Math.min(9000,f*9),t);lp.frequency.exponentialRampToValueAtTime(Math.max(900,f*2.2),t+.5);
+const e=AC.createGain();e.gain.setValueAtTime(.0001,t);e.gain.linearRampToValueAtTime(v,t+.006);e.gain.exponentialRampToValueAtTime(v*.35,t+.35);e.gain.exponentialRampToValueAtTime(.0001,t+L);e.connect(lp);lp.connect(bus);
+[['triangle',1,.7],['sine',2,.28],['sine',3,.12],['sine',4.02,.05]].forEach(([ty,k,g])=>{const o=AC.createOscillator(),og=AC.createGain();o.type=ty;o.frequency.value=f*k;og.gain.value=g;o.connect(og);og.connect(e);o.start(t);o.stop(t+L+.05)})}
+function sched(){if(!PL||PA)return;const now=AC.currentTime-T0;while(NI<EVT.length&&EVT[NI].t<now+1.2){const e=EVT[NI++];piano(e.m,Math.max(AC.currentTime,T0+e.t),e.d,e.v,BUS)}}
+setInterval(sched,60);
+const fmt=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+function startAt(off){ensureAC();AC.resume();if(BUS){const o=BUS;o.gain.setTargetAtTime(0,AC.currentTime,.03);setTimeout(()=>o.disconnect(),300)}
+BUS=mkBus();T0=AC.currentTime-off+.1;NI=EVT.findIndex(e=>e.t>=off-.02);if(NI<0)NI=EVT.length;PL=true;PA=false;lastLine=null;
+$('#disc').classList.add('spin');$('#pl').textContent='Tạm dừng';cancelAnimationFrame(raf);loop()}
+function endM(){if(LOOP){startAt(0);return}cancelAnimationFrame(raf);PL=false;PA=false;if(BUS)BUS.gain.setTargetAtTime(0,AC.currentTime,.6);$('#disc').classList.remove('spin');$('#pl').textContent='Phát lại';$('#pg').value=1000;$('#letter').classList.add('open');$('#lt').textContent='Gấp thư lại';KE.forEach(el=>{el._on=false;el.classList.remove('on')})}
+function loop(){raf=requestAnimationFrame(loop);const pos=Math.max(0,AC.currentTime-T0);if(pos>=TOT){endM();return}drawVz();
+if(!drag)$('#pg').value=pos/TOT*1000;$('#tc').textContent=fmt(pos);
+const act=new Set();for(const e of EVT){if(e.t>pos+.02)break;if(pos<e.t+Math.min(Math.max(e.d,.2),.7))act.add(e.m)}
+KE.forEach((el,m)=>{const on=act.has(m);if(el._on!==on){el._on=on;el.classList.toggle('on',on)}});
+const sec=SEC.find(s=>pos>=s.s-.5&&pos<s.e+1);if(sec)$('#np').textContent='♪ '+sec.n;
+const cur=LN.find(l=>pos>=l.t0&&pos<l.t1);
+LN.forEach(l=>{const on=l===cur,sp=l.el.children,f=on?(pos-l.t0)/(l.t1-l.t0):(pos>=l.t1?1:0);l.el.classList.toggle('on',on);for(let j=0;j<sp.length;j++)sp[j].classList.toggle('s',f>0&&j<f*sp.length+.3)});
+if(cur&&cur!==lastLine){lastLine=cur;$('#ly').scrollTop=cur.el.offsetTop-50}}
+$('#pl').onclick=()=>{if(!PL)startAt(0);else if(PA){AC.resume();PA=false;$('#disc').classList.add('spin');$('#pl').textContent='Tạm dừng'}else{AC.suspend();PA=true;$('#disc').classList.remove('spin');$('#pl').textContent='Tiếp tục'}};
+$('#pg').onpointerdown=()=>drag=true;$('#pg').onchange=e=>{drag=false;startAt(e.target.value/1000*TOT)};
+$('#vol').oninput=e=>{if(MG)MG.gain.value=e.target.value/100};
+$('#lt').onclick=()=>{const o=$('#letter').classList.toggle('open');$('#lt').setAttribute('aria-expanded',o);$('#lt').textContent=o?'Gấp thư lại':'Mở thư tay'};
+(function(){const kb=$('#kb'),bl=[1,3,6,8,10],ww=100/22;let w=0;
+for(let m=48;m<=84;m++){const el=document.createElement('div');if(bl.includes(m%12)){el.className='bk';el.style.cssText=`left:${w*ww-ww*.3}%;width:${ww*.6}%`}else{el.className='wk';w++}
+el.onpointerdown=e=>{e.preventDefault();ensureAC();AC.resume();piano(m,AC.currentTime+.01,.8,.5,UB);el.classList.add('on');setTimeout(()=>el.classList.toggle('on',!!el._on),220)};KE.set(m,el);kb.append(el)}})();
+build();$('#td').textContent=fmt(TOT);
+
+/* ticket + fireworks */
+const tk=$('#tk');let hov=false;
+tk.onpointermove=e=>{hov=true;const r=tk.getBoundingClientRect(),px=(e.clientX-r.left)/r.width,py=(e.clientY-r.top)/r.height;tk.style.setProperty('--ry',(px-.5)*22+'deg');tk.style.setProperty('--rx',-(py-.5)*16+'deg');tk.style.setProperty('--gx',px*100+'%');tk.style.setProperty('--gy',py*100+'%')};
+tk.onpointerleave=()=>{hov=false;tk.style.setProperty('--ry','0deg');tk.style.setProperty('--rx','0deg')};
+const fw=[];let fwOn=false;
+function burst(cx,cy,n,hue){for(let i=0;i<n;i++){const a=Math.random()*6.283,s=1+Math.random()*4;fw.push({x:cx,y:cy,vx:Math.cos(a)*s,vy:Math.sin(a)*s,l:1,h:hue+Math.random()*50})}if(!fwOn){fwOn=true;requestAnimationFrame(fwLoop)}}
+function fwLoop(){const[x,w,h]=fit($('#cv3'));x.clearRect(0,0,w,h);fw.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.05;p.vx*=.985;p.l-=.013;x.globalAlpha=Math.max(0,p.l);x.fillStyle=`hsl(${p.h} 100% 65%)`;x.fillRect(p.x,p.y,3.5,3.5)});
+for(let i=fw.length;i--;)if(fw[i].l<=0)fw.splice(i,1);x.globalAlpha=1;if(fw.length)requestAnimationFrame(fwLoop);else{fwOn=false;x.clearRect(0,0,w,h)}}
+let holes=0;
+$('#pu').onclick=()=>{const sl=$$('.slot');if(holes>=5){holes=0;sl.forEach(s=>s.classList.remove('done'));$('#pu').textContent='Bấm lỗ vé';$('#pm').textContent='Bấm 5 lần để vé hợp lệ.';return}
+const s=sl[holes++];s.classList.add('done');punchSnd();const c=$('#cv3').getBoundingClientRect(),r=s.getBoundingClientRect();burst(r.left-c.left+13,r.top-c.top+13,40,holes*60);
+if(holes===5){boom();setTimeout(boom,260);setTimeout(()=>burst(c.width*.3,c.height*.3,70,40),250);setTimeout(()=>burst(c.width*.7,c.height*.4,70,300),500);setTimeout(()=>burst(c.width*.5,c.height*.2,90,180),750);
+$('#pm').textContent='Vé hợp lệ! Tàu Bắc Cực sắp chạy, chúc '+lc(B)+' có một Noel 2026 thật trọn vẹn.';$('#pu').textContent='Bấm lại từ đầu'}else $('#pm').textContent='Đã bấm '+holes+'/5'};
+
+/* snow + loop + tabs */
+function Snow(sel,n,sp){const f=Array.from({length:n},()=>({x:Math.random(),y:Math.random(),r:Math.random()*2.2+.8,v:Math.random()*.8+.3,p:Math.random()*6.3}));
+return t=>{const[x,w,h]=fit($(sel));x.clearRect(0,0,w,h);x.fillStyle='#fff';x.globalAlpha=.85;f.forEach(o=>{o.y+=o.v*sp*1.5/h;if(o.y>1)o.y=-.02;x.beginPath();x.arc(o.x*w+Math.sin(t/1200+o.p)*14,o.y*h,o.r,0,6.3);x.fill()})}}
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches,S1=Snow('#sn',rm?20:70,1),S2=Snow('#cv5',rm?30:90,1.6);let tab='t1';
+function tick(t){if(SNOW)S1(t);if(tab==='t1')drawHeart(t);if(tab==='t2')drawSky(t);if(tab==='t5')S2(t);if(tab==='t3'&&!PL)drawVz();if(tab==='t4'&&!hov&&!rm){tk.style.setProperty('--ry',Math.sin(t/1400)*7+'deg');tk.style.setProperty('--rx',Math.cos(t/1900)*4+'deg');tk.style.setProperty('--gx',50+Math.sin(t/1400)*30+'%')}requestAnimationFrame(tick)}
+
+let lastH=-1;
+const clk=()=>{const d=new Date(),h=d.getHours();$('#clk').textContent=d.toLocaleString('vi-VN',{weekday:'long',day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit',second:'2-digit'});
+cd();$('#bpm').textContent=(71+Math.round(4*Math.sin(Date.now()/3500)))+' lần/phút';$('#gr').textContent=(h<11?'Chào buổi sáng':h<14?'Chào buổi trưa':h<18?'Chào buổi chiều':'Chào buổi tối')+', '+lc(B);
+if(h!==lastH){lastH=h;$('.hours').innerHTML=[15,14,14,13].map((t,i)=>`<div>${i?String((h+i)%24).padStart(2,'0')+':00':'Bây giờ'}<br>❄<br>${t}°<br>❤ 37°</div>`).join('')+'<div>Sáng mai<br>☃<br>12°<br>❤ 37°</div>'}};
+const LC=['#ff5a5f','#ffc872','#6fcf9f','#6ea8ff','#ff8fd0'];$('.lights').innerHTML=Array.from({length:16},(_,i)=>`<i style="--c:${LC[i%5]};--d:${(i*.37)%2.4}s"></i>`).join('');
+/* tính năng mới: đếm ngược, rút lời chúc, ảnh, chủ đề, phổ âm */
+function cd(){const n=new Date(),y=n.getFullYear(),day=864e5,p=v=>String(v).padStart(2,'0');let t=new Date(y,11,25),msg;
+if(n>=t&&n<new Date(t.getTime()+day))msg='🎄 Hôm nay là Giáng sinh, chúc '+lc(B)+' thật nhiều niềm vui!';
+else{if(n>=t)t=new Date(y+1,11,25);const d=t-n,D=Math.floor(d/day);msg=(D?D+' ngày ':'')+p(Math.floor(d%day/36e5))+':'+p(Math.floor(d%36e5/6e4))+':'+p(Math.floor(d%6e4/1e3))+' nữa là Giáng sinh '+t.getFullYear()}
+$('#cd').textContent=msg}
+const WS=['{a} chúc {b} một năm mới bình an, mọi điều tốt lành tìm đến.','Mong {b} luôn có người thương bên cạnh, có cơm ngon canh ngọt mỗi ngày.','Chúc {b} giàu sức khỏe, giàu niềm vui và giàu cả những giấc ngủ ngon.','Năm mới, mong mọi dự định của {b} đều nở hoa.','Cảm ơn {b} vì đã là điểm tựa vững chãi của {a}.','Chúc {b} ít lo toan, nhiều tiếng cười, và mỗi sáng thức dậy đều bình yên.','Mong những điều {b} đang chờ đợi sẽ đến đúng lúc nhất.','Chúc {b} một mùa đông ấm, vì có {a} ở đây gửi lời yêu thương.','Mong {b} luôn nhớ rằng {b} là người rất đặc biệt với {a}.','Chúc {b} luôn tìm được niềm vui trong những điều giản dị nhất.'];
+let wi=-1;
+$('#wf').onclick=()=>{let i;do{i=Math.floor(Math.random()*WS.length)}while(i===wi);wi=i;const c=$('#fc');c.hidden=false;c.classList.remove('pop');void c.offsetWidth;c.classList.add('pop');c.textContent='“'+WS[i].replace(/^\{a\}/,A).replace(/\{b\}/g,lc(B)).replace(/\{a\}/g,lc(A))+'”'};
+$('#mb').onclick=()=>$('#mf').click();
+$('#pb').onclick=()=>$('#pf').click();
+$('#pf').onchange=e=>{const f=e.target.files[0];if(!f)return;$('#px').src=URL.createObjectURL(f);$('#px').hidden=false;$('#tk').classList.add('has-px')};
+const TH={warm:'#1a0b10',night:'#0a1024',pine:'#07160f'};
+function setTheme(t){if(!TH[t])t='warm';if(t==='warm')document.documentElement.removeAttribute('data-theme');else document.documentElement.dataset.theme=t;$('meta[name=theme-color]').content=TH[t];$$('.themes .btn').forEach(b=>b.classList.toggle('on',b.dataset.th===t));try{localStorage.setItem('noel26th',t)}catch(e){}}
+$$('.themes .btn').forEach(b=>b.onclick=()=>setTheme(b.dataset.th));
+{let th='warm';try{th=localStorage.getItem('noel26th')||'warm'}catch(e){}setTheme(th)}
+function drawVz(){const[x,w,h]=fit($('#vz'));x.clearRect(0,0,w,h);const n=40,bw=w/n;let d=null;if(AN&&PL&&!PA){d=new Uint8Array(AN.frequencyBinCount);AN.getByteFrequencyData(d)}
+for(let i=0;i<n;i++){const v=d?d[Math.floor(2*Math.pow(1.11,i))]/255:0,bh=Math.max(3,v*h*.95),g=x.createLinearGradient(0,h-bh,0,h);g.addColorStop(0,'#ffd98f');g.addColorStop(1,'#e8625a');x.fillStyle=g;x.globalAlpha=d?.9:.25;x.fillRect(i*bw+1.5,h-bh,bw-3,bh)}x.globalAlpha=1}
+/* khởi tạo: tên đã lưu, tab, phím tắt, thiệp mở đầu */
+const BH=[],SH={on:0},VIS=new Set();let lastStar=null;
+function spawnHearts(e){const r=$('#cv1').getBoundingClientRect(),px=e.clientX-r.left-r.width/2,py=e.clientY-r.top-r.height/2;for(let i=0;i<14;i++)BH.push({x:px,y:py,vx:(Math.random()-.5)*3,vy:-1-Math.random()*2,l:1,s:.7+Math.random()*.8})}
+try{const sv=JSON.parse(localStorage.getItem('noel26')||'null');if(Array.isArray(sv)&&sv.length>=3){if(sv[3])$('#nM').value=String(sv[3]);$('#nA').value=String(sv[0]);$('#nB').value=String(sv[1]);$('#nF').value=String(sv[2])}}catch(e){}
+const HM={t1:'tim',t2:'sao',t3:'nhac',t4:'ve',t5:'thoitiet'},HR=Object.fromEntries(Object.entries(HM).map(([k,v])=>[v,k]));
+function go(t,fromHash){if(!HM[t])t='t1';tab=t;if(t!=='t1'&&FSND)fireSound(false);if(t!=='t1'&&HBS)$('#hb').click();$$('nav button').forEach(x=>{const on=x.dataset.t===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1});$$('.pane').forEach(p=>p.hidden=p.id!==t);$('#ph').classList.toggle('go',t==='t5');if(!fromHash){try{location.hash=HM[t]}catch(e){}}}
+$$('nav button').forEach((b,i,all)=>{b.id='tb'+i;b.setAttribute('aria-controls',b.dataset.t);const p=$('#'+b.dataset.t);p.setAttribute('role','tabpanel');p.setAttribute('aria-labelledby',b.id);
+b.onclick=()=>go(b.dataset.t);b.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){const n=all[(i+d+all.length)%all.length];n.focus();go(n.dataset.t);e.preventDefault()}}});
+addEventListener('hashchange',()=>go(HR[location.hash.slice(1)]||'t1',true));
+addEventListener('keydown',e=>{
+if(tab==='t1'&&mode!=='heart'&&/^[1-5]$/.test(e.key)&&!/INPUT|TEXTAREA/.test(e.target.tagName)&&!e.target.isContentEditable){const g=GR[+e.key-1];if(g){const r=$('#cv1').getBoundingClientRect();$('#cv1').dispatchEvent(new MouseEvent('click',{clientX:r.left+g.x+g.w/2,clientY:r.top+g.y+g.h*.6}))}}
+if(e.key==='Escape'&&!$('#mc').hidden){$('#mc').hidden=true;if(lastStar)lastStar.focus()}
+if(e.code==='Space'&&tab==='t3'&&!/INPUT|BUTTON|TEXTAREA|SELECT/.test(e.target.tagName)&&!e.target.isContentEditable){e.preventDefault();$('#pl').click()}});
+/* âm thanh hiệu ứng: tiếng lửa, tiếng bấm lỗ vé, pháo hoa (ngữ cảnh âm thanh riêng, không ảnh hưởng nhạc) */
+let HBS=false,HBK=null,FX,LOOP=false,SNOW=true,FSND=false,fsT=null,fsR=null;
+const fx=()=>{if(!FX)FX=new(window.AudioContext||window.webkitAudioContext)();FX.resume();return FX};
+function nz(c,dur,ft,fq,g,ex){const n=Math.max(1,Math.floor(c.sampleRate*dur)),b=c.createBuffer(1,n,c.sampleRate),d=b.getChannelData(0);for(let i=0;i<n;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/n,ex||3);const q=c.createBufferSource();q.buffer=b;const f=c.createBiquadFilter();f.type=ft;f.frequency.value=fq;const gn=c.createGain();gn.gain.value=g;q.connect(f);f.connect(gn);gn.connect(c.destination);q.start()}
+function punchSnd(){try{const c=fx();nz(c,.04,'bandpass',2600,.6,2);const o=c.createOscillator(),g=c.createGain();o.frequency.setValueAtTime(160,c.currentTime);o.frequency.exponentialRampToValueAtTime(60,c.currentTime+.1);g.gain.setValueAtTime(.35,c.currentTime);g.gain.exponentialRampToValueAtTime(.001,c.currentTime+.12);o.connect(g);g.connect(c.destination);o.start();o.stop(c.currentTime+.13);if(navigator.vibrate)navigator.vibrate(20)}catch(e){}}
+function boom(){try{const c=fx();nz(c,.5,'lowpass',500,.8,2);setTimeout(()=>nz(c,.15,'highpass',3000,.4,4),120)}catch(e){}}
+function fireSound(on){FSND=on;clearInterval(fsT);if(fsR){try{fsR.stop()}catch(e){}fsR=null}$('#fs').setAttribute('aria-pressed',on);$('#fs').textContent=on?'🔊 Tắt tiếng lửa':'🔈 Bật tiếng lửa';if(!on)return;
+try{const c=fx(),n=c.sampleRate*2,b=c.createBuffer(1,n,c.sampleRate),d=b.getChannelData(0);let l=0;for(let i=0;i<n;i++){l=(l+.02*(Math.random()*2-1))/1.02;d[i]=l*3}
+const q=c.createBufferSource();q.buffer=b;q.loop=true;const lp=c.createBiquadFilter();lp.type='lowpass';lp.frequency.value=380;const g=c.createGain();g.gain.value=.3;q.connect(lp);lp.connect(g);g.connect(c.destination);q.start();fsR=q;
+fsT=setInterval(()=>{if(Math.random()<.65)nz(c,.01+Math.random()*.03,'bandpass',1200+Math.random()*3500,.15+Math.random()*.5,3);if(Math.random()<.08)nz(c,.12,'highpass',2500,.5,4)},100)}catch(e){}}
+$('#fs').onclick=()=>fireSound(!FSND);
+function thump(v){try{const c=fx(),o=c.createOscillator(),g=c.createGain();o.frequency.setValueAtTime(75,c.currentTime);o.frequency.exponentialRampToValueAtTime(38,c.currentTime+.12);g.gain.setValueAtTime(.0001,c.currentTime);g.gain.linearRampToValueAtTime(.55*v,c.currentTime+.01);g.gain.exponentialRampToValueAtTime(.001,c.currentTime+.16);o.connect(g);g.connect(c.destination);o.start();o.stop(c.currentTime+.18)}catch(e){}}
+$('#hb').onclick=()=>{HBS=!HBS;HBK=null;$('#hb').setAttribute('aria-pressed',HBS);$('#hb').textContent=HBS?'💓 Tắt nhịp tim':'💓 Nghe nhịp tim'};
+$('#lp').onclick=()=>{LOOP=!LOOP;$('#lp').setAttribute('aria-pressed',LOOP);$('#lp').classList.toggle('on',LOOP)};
+$('#sw').onclick=()=>{SNOW=!SNOW;$('#sw').setAttribute('aria-pressed',SNOW);$('#sw').textContent='❄ Tuyết: '+(SNOW?'bật':'tắt');if(!SNOW){const[x,w,h]=fit($('#sn'));x.clearRect(0,0,w,h)}};
+const sp=$('#splash');let seen=false;try{seen=sessionStorage.getItem('noel26open')==='1'}catch(e){}
+if(seen||location.hash)sp.remove();else{$('#op').onclick=()=>{sp.classList.add('gone');try{sessionStorage.setItem('noel26open','1')}catch(e){}setTimeout(()=>sp.remove(),800)};$('#op').focus({preventScroll:true})}
+setInterval(clk,1000);bind();clk();go(HR[location.hash.slice(1)]||'t1',true);requestAnimationFrame(tick);
+</script>
+</body>
+</html>
